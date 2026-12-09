@@ -1,0 +1,21 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.quote-summary { margin: 16px 0; }
+.quote-summary > div { display: flex; justify-content: space-between; align-items: baseline; padding: 6px 0; }
+.quote-summary dt, .quote-summary dd { margin: 0; }
+.quote-summary dd { font-weight: 700; }
+.quote-summary-total { border-top: 1px solid #e0e0e0; margin-top: 6px; padding-top: 10px !important; }
+.quote-summary-total dt { font-weight: 700; }
+.quote-summary-total dd { color: #F59E0B; font-size: 1.25rem; font-weight: 900; }

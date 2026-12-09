@@ -1,0 +1,2 @@
+ALTER TABLE checkout_attempts ADD COLUMN shipping_minor BIGINT NOT NULL DEFAULT 0;
+ALTER TABLE orders ADD COLUMN shipping_minor BIGINT NOT NULL DEFAULT 0;

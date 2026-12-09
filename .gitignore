@@ -1,0 +1,11 @@
+.DS_Store
+.idea/
+.env
+.env.*
+!.env.example
+node_modules/
+target/
+dist/
+build/
+coverage/
+*.log
